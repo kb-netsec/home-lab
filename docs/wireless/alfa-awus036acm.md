@@ -1,4 +1,4 @@
-Found a wireless adapter for my Debian lab workstation. I wanted an adapter that had good Linux compatibility with monitor mode and packet injection. 
+Found a wireless adapter for my Debian lab workstation. I wanted an adapter that had good Linux compatibility with monitor mode and packet injection. I ended up with an Alfa AWUS036ACM after comparing a few.
 
 I plugged it in out of the box and Debian could already see it. Ok, off to a good start. 
 
