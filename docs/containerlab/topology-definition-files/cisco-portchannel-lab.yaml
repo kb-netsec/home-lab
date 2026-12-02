@@ -1,0 +1,21 @@
+topology:
+  nodes:
+
+    BDF:
+      kind: cisco_iol
+      image: vrnetlab/cisco_iol:L2-17.18.02
+      type: L2
+
+    IDF:
+      kind: cisco_iol
+      image: vrnetlab/cisco_iol:L2-17.18.02
+      type: L2
+
+    TEST-HOST:
+      kind: linux
+      image: alpine:latest
+
+  links:
+    - endpoints: ["BDF:Ethernet0/1", "IDF:Ethernet0/1"]
+    - endpoints: ["BDF:Ethernet0/2", "IDF:Ethernet0/2"]
+    - endpoints: ["TEST-HOST:eth1", "IDF:Ethernet0/3"]
