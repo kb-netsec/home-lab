@@ -15,6 +15,7 @@ topology:
     TEST-HOST:
       kind: linux
       image: alpine:latest
+      # to access shell on TEST-HOST: docker exec -it clab-cisco-portchannel-lab-TEST-HOST sh
 
   links:
     - endpoints: ["BDF:Ethernet0/1", "IDF:Ethernet0/1"]
